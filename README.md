@@ -64,5 +64,18 @@ npm run zip            # .output/ochoko-<versión>-chrome.zip
 npm run zip:firefox    # incluye el zip de fuentes que pide AMO
 ```
 
-Con `.env.production` apuntando a `https://api.kanpaiwiki.com` y el `client_id` de la app de
-producción. Ambas tiendas piden una política de privacidad.
+Sin `.env`, el código ya usa los valores de producción (API, web y `client_id` de la app
+pública, que no es secreto). Ambas tiendas piden una política de privacidad
+(`https://kanpaiwiki.com/legal/privacy`). Las imágenes de las tiendas están en `store/`.
+
+### Firefox (AMO): compilar desde el código fuente
+
+Node 22 y npm 10, sin `.env`:
+
+```bash
+npm ci
+npm run zip:firefox    # .output/firefox-mv3 = el contenido de ochoko-<versión>-firefox.zip
+```
+
+El aviso `UNSAFE_VAR_ASSIGNMENT` (innerHTML) de `web-ext lint` sale del motor de Vue, no
+de este código, que no usa `v-html`.

@@ -1,7 +1,9 @@
-// Orígenes y app OAuth (del .env; ver .env.example)
-export const KW_API = (import.meta.env.WXT_KW_API ?? 'https://api.kanpaiwiki.com').replace(/\/$/, '');
-export const KW_WEB = (import.meta.env.WXT_KW_WEB ?? 'https://kanpaiwiki.com').replace(/\/$/, '');
-export const KW_CLIENT_ID: string = import.meta.env.WXT_KW_CLIENT_ID ?? '';
+// Orígenes y app OAuth. Por defecto, los de producción (así se compila igual
+// sin .env, como hacen los revisores de AMO); el .env de dev los cambia.
+export const KW_API = (import.meta.env.WXT_KW_API || 'https://api.kanpaiwiki.com').replace(/\/$/, '');
+export const KW_WEB = (import.meta.env.WXT_KW_WEB || 'https://kanpaiwiki.com').replace(/\/$/, '');
+/** App pública «Ochoko» (sin secreto): el client_id no es secreto */
+export const KW_CLIENT_ID: string = import.meta.env.WXT_KW_CLIENT_ID || '01a29f06-0940-7595-8d32-1beae554780f';
 
 export const SCOPES = ['profile:read', 'lists:read', 'lists:write', 'notifications:read', 'notifications:write'];
 
