@@ -9,6 +9,8 @@
     "dev:firefox": "wxt -b firefox",
     "build": "wxt build",
     "build:firefox": "wxt build -b firefox",
+    "build:dev": "wxt build --mode development",
+    "build:dev:firefox": "wxt build -b firefox --mode development",
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "icons": "python3 -I scripts/icons.py",

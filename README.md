@@ -29,9 +29,13 @@ npm run dev:firefox
 npm run check          # tipos
 ```
 
-Para cargarla a mano: `npm run build` y, en `chrome://extensions` (modo desarrollador),
-«Cargar descomprimida» → `.output/chrome-mv3`. Firefox: `about:debugging` →
-«Cargar complemento temporal» → `.output/firefox-mv3/manifest.json`.
+`npm run build` y `zip` usan `.env.production` (producción); para compilar contra dev,
+`npm run build:dev`.
+
+Para cargarla a mano: `npm run build:dev` y, en `chrome://extensions` (modo desarrollador),
+«Cargar descomprimida» → `.output/chrome-mv3-dev`. Firefox: `about:debugging` →
+«Cargar complemento temporal» → `.output/firefox-mv3-dev/manifest.json`
+(tras `npm run build:dev:firefox`).
 
 ### App OAuth
 
@@ -42,9 +46,11 @@ dirección de vuelta depende del id de la extensión:
   pública en base64); sin ella, Chrome lo calcula de la carpeta y cambia en cada equipo.
 - Firefox: `https://<sha1 de ochoko@kanpaiwiki.com>.extensions.allizom.org/`.
 
-En dev la pantalla de inicio de sesión muestra la dirección exacta. Al publicar en la
-Chrome Web Store, la tienda da su propia clave: se pone en `WXT_KW_MANIFEST_KEY` y su
-dirección en la app de producción.
+En dev la pantalla de inicio de sesión muestra la dirección exacta.
+
+En producción la app es «Ochoko», de la cuenta `kanpaiwiki`. Tiene la dirección de
+Firefox; la de Chrome se añade tras la primera subida a la Chrome Web Store, que es quien
+fija el id (su clave pública, en «Paquete», sirve para tener el mismo id en local).
 
 ## Iconos
 
