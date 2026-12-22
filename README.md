@@ -79,3 +79,7 @@ npm run zip:firefox    # .output/firefox-mv3 = el contenido de ochoko-<versión>
 
 El aviso `UNSAFE_VAR_ASSIGNMENT` (innerHTML) de `web-ext lint` sale del motor de Vue, no
 de este código, que no usa `v-html`.
+
+## Licencia
+
+[MIT](LICENSE). Los nombres y el logo de KanpaiWiki y Ochoko no entran en la licencia.
