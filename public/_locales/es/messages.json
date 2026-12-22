@@ -143,5 +143,300 @@
   },
   "searchPlaceholder": {
     "message": "Buscar en KanpaiWiki"
+  },
+  "n_suggestion_approved_create": {
+    "message": "Se ha aprobado tu solicitud para añadir $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_suggestion_approved_edit": {
+    "message": "Se ha aprobado tu sugerencia de edición de $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_suggestion_approved": {
+    "message": "Tu sugerencia de edición fue aprobada."
+  },
+  "n_suggestion_rejected": {
+    "message": "Tu sugerencia de edición fue rechazada."
+  },
+  "n_new_follower": {
+    "message": "$ACTOR$ ha empezado a seguirte.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_review_liked": {
+    "message": "A $ACTOR$ le ha gustado tu reseña.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_review_disliked": {
+    "message": "A $ACTOR$ no le ha gustado tu reseña.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_activity_liked": {
+    "message": "A $ACTOR$ le ha gustado tu actividad.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_activity_commented": {
+    "message": "$ACTOR$ ha comentado tu actividad.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_subscribed_activity_liked": {
+    "message": "A $ACTOR$ le ha gustado una actividad a la que estás suscrito.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_subscribed_activity_commented": {
+    "message": "$ACTOR$ ha comentado en una actividad a la que estás suscrito.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_new_message": {
+    "message": "$ACTOR$ te ha enviado un mensaje.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_forum_comment_replied": {
+    "message": "$ACTOR$ ha respondido a tu comentario en «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_forum_thread_commented": {
+    "message": "$ACTOR$ ha comentado en «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_forum_thread": {
+    "message": "$ACTOR$ te ha mencionado en el hilo «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_forum_comment": {
+    "message": "$ACTOR$ te ha mencionado en un comentario de «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_activity": {
+    "message": "$ACTOR$ te ha mencionado en una actividad.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_mention_activity_comment": {
+    "message": "$ACTOR$ te ha mencionado en un comentario de una actividad.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_mention_default": {
+    "message": "$ACTOR$ te ha mencionado.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_media_premiered": {
+    "message": "¡Se ha estrenado $ACTOR$!",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_new_episode": {
+    "message": "Ya está disponible el episodio $EPISODE$ de $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "episode": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_related_media_added": {
+    "message": "$ACTOR$ ha sido añadido al sitio.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_premiere_announced": {
+    "message": "$ACTOR$ se estrenará $PREMIERE$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "premiere": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_new_trailer": {
+    "message": "Nuevo tráiler de $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_badge_earned": {
+    "message": "Has conseguido la insignia $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_badge_earned_level": {
+    "message": "Has conseguido la insignia $ACTOR$ ($LEVEL$).",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "level": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_wrapped_ready": {
+    "message": "¡Tu Wrapped $YEAR$ ya está listo! Descubre tu año en KanpaiWiki.",
+    "placeholders": {
+      "year": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_premiere_day": {
+    "message": "el $DAY$ de $MONTH$ de $YEAR$",
+    "placeholders": {
+      "day": {
+        "content": "$1"
+      },
+      "month": {
+        "content": "$2"
+      },
+      "year": {
+        "content": "$3"
+      }
+    }
+  },
+  "n_premiere_month": {
+    "message": "en $MONTH$ de $YEAR$",
+    "placeholders": {
+      "month": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_premiere_season": {
+    "message": "en $SEASON$ $YEAR$",
+    "placeholders": {
+      "season": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_premiere_year": {
+    "message": "en $YEAR$",
+    "placeholders": {
+      "year": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_season_winter": {
+    "message": "Invierno"
+  },
+  "n_season_spring": {
+    "message": "Primavera"
+  },
+  "n_season_summer": {
+    "message": "Verano"
+  },
+  "n_season_fall": {
+    "message": "Otoño"
+  },
+  "n_tier_bronze": {
+    "message": "Bronce"
+  },
+  "n_tier_silver": {
+    "message": "Plata"
+  },
+  "n_tier_gold": {
+    "message": "Oro"
+  },
+  "n_tier_sakura": {
+    "message": "Sakura"
   }
 }

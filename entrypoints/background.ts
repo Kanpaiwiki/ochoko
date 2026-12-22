@@ -3,6 +3,7 @@ import { api, plusOne } from '@/utils/api';
 import { tokens } from '@/utils/auth';
 import { KW_WEB, POLL_MINUTES, t } from '@/utils/config';
 import { mediaTitle } from '@/utils/media';
+import { notificationText } from '@/utils/notifications';
 import { desktopAlerts, pendingSearch, seenNotifications } from '@/utils/state';
 import type { KwNotification } from '@/utils/types';
 
@@ -125,7 +126,7 @@ async function announce() {
       type: 'basic',
       iconUrl: browser.runtime.getURL('/icon/128.png'),
       title: 'KanpaiWiki',
-      message: n.message,
+      message: notificationText(n),
       ...(!import.meta.env.FIREFOX && n.kind === 'new_episode' && n.media_id
         ? { buttons: [{ title: `${t('plusOne')} · ${t('plusOneTitle')}` }] }
         : {}),

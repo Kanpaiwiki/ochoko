@@ -12,7 +12,7 @@
       <button v-for="n in items" :key="n.id" class="row item" :class="{ unread: !n.read }" @click="open(n)">
         <img v-if="n.image" class="pic" :src="n.image" alt="" loading="lazy" />
         <div class="body">
-          <span>{{ n.message }}</span>
+          <span>{{ notificationText(n) }}</span>
           <span class="small muted">{{ fromNow(n.created_at) }}</span>
         </div>
       </button>
@@ -25,6 +25,7 @@ import { onMounted, ref } from 'vue';
 import { api } from '@/utils/api';
 import { KW_WEB, t } from '@/utils/config';
 import { fromNow } from '@/utils/media';
+import { notificationText } from '@/utils/notifications';
 import type { KwNotification } from '@/utils/types';
 
 const emit = defineEmits<{ read: [] }>();

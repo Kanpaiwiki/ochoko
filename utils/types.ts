@@ -35,6 +35,20 @@ export interface KwNotification {
   message: string;
   url: string | null;
   image: string | null;
+  actor: { id: number; username: string; name?: string; avatar: string | null } | null;
+  /** Piezas de la frase (para montarla en el idioma del navegador) */
+  details?: {
+    title: string | null;
+    episode: number | null;
+    thread_title: string | null;
+    entity_title: string | null;
+    action: string | null;
+    vote: string | null;
+    context: string | null;
+    premiere: { year: number; month: number | null; day: number | null; season: string | null } | null;
+    badge: { name: string; level: number | null; max_level: number } | null;
+    year: number | null;
+  };
   media_id: number | null;
   read: boolean;
   created_at: string;

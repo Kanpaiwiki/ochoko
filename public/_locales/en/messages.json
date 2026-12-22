@@ -143,5 +143,300 @@
   },
   "searchPlaceholder": {
     "message": "Search KanpaiWiki"
+  },
+  "n_suggestion_approved_create": {
+    "message": "Your request to add $ACTOR$ has been approved.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_suggestion_approved_edit": {
+    "message": "Your edit suggestion for $ACTOR$ has been approved.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_suggestion_approved": {
+    "message": "Your edit suggestion was approved."
+  },
+  "n_suggestion_rejected": {
+    "message": "Your edit suggestion was rejected."
+  },
+  "n_new_follower": {
+    "message": "$ACTOR$ started following you.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_review_liked": {
+    "message": "$ACTOR$ liked your review.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_review_disliked": {
+    "message": "$ACTOR$ disliked your review.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_activity_liked": {
+    "message": "$ACTOR$ liked your activity.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_activity_commented": {
+    "message": "$ACTOR$ commented on your activity.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_subscribed_activity_liked": {
+    "message": "$ACTOR$ liked an activity you're subscribed to.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_subscribed_activity_commented": {
+    "message": "$ACTOR$ commented on an activity you're subscribed to.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_new_message": {
+    "message": "$ACTOR$ sent you a message.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_forum_comment_replied": {
+    "message": "$ACTOR$ replied to your comment in «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_forum_thread_commented": {
+    "message": "$ACTOR$ commented in «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_forum_thread": {
+    "message": "$ACTOR$ mentioned you in the thread «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_forum_comment": {
+    "message": "$ACTOR$ mentioned you in a comment in «$THREAD$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "thread": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_mention_activity": {
+    "message": "$ACTOR$ mentioned you in an activity.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_mention_activity_comment": {
+    "message": "$ACTOR$ mentioned you in a comment on an activity.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_mention_default": {
+    "message": "$ACTOR$ mentioned you.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_media_premiered": {
+    "message": "$ACTOR$ has premiered!",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_new_episode": {
+    "message": "Episode $EPISODE$ of $ACTOR$ is now available.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "episode": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_related_media_added": {
+    "message": "$ACTOR$ has been added to the site.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_premiere_announced": {
+    "message": "$ACTOR$ will premiere $PREMIERE$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "premiere": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_new_trailer": {
+    "message": "New trailer for $ACTOR$.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_badge_earned": {
+    "message": "You've earned the $ACTOR$ badge.",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_badge_earned_level": {
+    "message": "You've earned the $ACTOR$ badge ($LEVEL$).",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "level": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_wrapped_ready": {
+    "message": "Your $YEAR$ Wrapped is ready! Discover your year on KanpaiWiki.",
+    "placeholders": {
+      "year": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_premiere_day": {
+    "message": "on $DAY$ $MONTH$ $YEAR$",
+    "placeholders": {
+      "day": {
+        "content": "$1"
+      },
+      "month": {
+        "content": "$2"
+      },
+      "year": {
+        "content": "$3"
+      }
+    }
+  },
+  "n_premiere_month": {
+    "message": "in $MONTH$ $YEAR$",
+    "placeholders": {
+      "month": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_premiere_season": {
+    "message": "in $SEASON$ $YEAR$",
+    "placeholders": {
+      "season": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_premiere_year": {
+    "message": "in $YEAR$",
+    "placeholders": {
+      "year": {
+        "content": "$1"
+      }
+    }
+  },
+  "n_season_winter": {
+    "message": "Winter"
+  },
+  "n_season_spring": {
+    "message": "Spring"
+  },
+  "n_season_summer": {
+    "message": "Summer"
+  },
+  "n_season_fall": {
+    "message": "Autumn"
+  },
+  "n_tier_bronze": {
+    "message": "Bronze"
+  },
+  "n_tier_silver": {
+    "message": "Silver"
+  },
+  "n_tier_gold": {
+    "message": "Gold"
+  },
+  "n_tier_sakura": {
+    "message": "Sakura"
   }
 }
