@@ -1,0 +1,147 @@
+{
+  "extName": {
+    "message": "Ochoko — KanpaiWiki"
+  },
+  "extDescription": {
+    "message": "Tu lista de KanpaiWiki a mano: lo que estás viendo, próximos episodios y notificaciones."
+  },
+  "login": {
+    "message": "Iniciar sesión con KanpaiWiki"
+  },
+  "loginHint": {
+    "message": "Lleva tu lista, los próximos episodios y tus notificaciones en el navegador."
+  },
+  "loginFailed": {
+    "message": "No se pudo iniciar sesión. Inténtalo de nuevo."
+  },
+  "logout": {
+    "message": "Cerrar sesión"
+  },
+  "tabWatching": {
+    "message": "Viendo"
+  },
+  "tabNotifications": {
+    "message": "Avisos"
+  },
+  "emptyWatching": {
+    "message": "No tienes nada en curso."
+  },
+  "emptyNotifications": {
+    "message": "No tienes notificaciones."
+  },
+  "markAllRead": {
+    "message": "Marcar todas como leídas"
+  },
+  "loadError": {
+    "message": "No se pudo cargar. Comprueba tu conexión."
+  },
+  "retry": {
+    "message": "Reintentar"
+  },
+  "plusOne": {
+    "message": "+1"
+  },
+  "plusOneTitle": {
+    "message": "Sumar un episodio o capítulo"
+  },
+  "behind": {
+    "message": "$N$ por detrás",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "nextEpisode": {
+    "message": "Ep. $EP$ · $WHEN$",
+    "placeholders": {
+      "ep": {
+        "content": "$1"
+      },
+      "when": {
+        "content": "$2"
+      }
+    }
+  },
+  "completed": {
+    "message": "¡Terminada! ¿Qué nota le pones?"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "skip": {
+    "message": "Ahora no"
+  },
+  "onThisPage": {
+    "message": "En esta página"
+  },
+  "inYourList": {
+    "message": "En tu lista: $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "addPlanning": {
+    "message": "Planeo verla"
+  },
+  "addWatching": {
+    "message": "Empezar"
+  },
+  "notInKw": {
+    "message": "Esta obra aún no está en KanpaiWiki."
+  },
+  "desktopAlerts": {
+    "message": "Avisos de escritorio"
+  },
+  "openKw": {
+    "message": "Abrir KanpaiWiki"
+  },
+  "searchMenu": {
+    "message": "Buscar «%s» en KanpaiWiki"
+  },
+  "omniboxDefault": {
+    "message": "Buscar en KanpaiWiki: %s"
+  },
+  "status_WATCHING": {
+    "message": "Viendo"
+  },
+  "status_COMPLETED": {
+    "message": "Completada"
+  },
+  "status_PLANNING": {
+    "message": "Planeada"
+  },
+  "status_DROPPED": {
+    "message": "Abandonada"
+  },
+  "status_PAUSED": {
+    "message": "En pausa"
+  },
+  "status_REPEATING": {
+    "message": "Repitiendo"
+  },
+  "inTime": {
+    "message": "en $T$",
+    "placeholders": {
+      "t": {
+        "content": "$1"
+      }
+    }
+  },
+  "ago": {
+    "message": "hace $T$",
+    "placeholders": {
+      "t": {
+        "content": "$1"
+      }
+    }
+  },
+  "aired": {
+    "message": "ya emitido"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar en KanpaiWiki"
+  }
+}

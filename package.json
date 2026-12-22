@@ -1,0 +1,26 @@
+{
+  "name": "ochoko",
+  "description": "Ochoko — extensión de navegador de KanpaiWiki",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "icons": "python3 -I scripts/icons.py",
+    "check": "vue-tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@wxt-dev/module-vue": "^1.0.3",
+    "typescript": "^5.9.0",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4",
+    "wxt": "^0.21.5"
+  }
+}

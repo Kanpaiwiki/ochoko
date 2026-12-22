@@ -1,0 +1,147 @@
+{
+  "extName": {
+    "message": "Ochoko — KanpaiWiki"
+  },
+  "extDescription": {
+    "message": "Your KanpaiWiki list at hand: what you're watching, upcoming episodes and notifications."
+  },
+  "login": {
+    "message": "Sign in with KanpaiWiki"
+  },
+  "loginHint": {
+    "message": "Keep your list, upcoming episodes and notifications in your browser."
+  },
+  "loginFailed": {
+    "message": "Couldn't sign in. Please try again."
+  },
+  "logout": {
+    "message": "Sign out"
+  },
+  "tabWatching": {
+    "message": "Watching"
+  },
+  "tabNotifications": {
+    "message": "Alerts"
+  },
+  "emptyWatching": {
+    "message": "Nothing in progress."
+  },
+  "emptyNotifications": {
+    "message": "No notifications."
+  },
+  "markAllRead": {
+    "message": "Mark all as read"
+  },
+  "loadError": {
+    "message": "Couldn't load. Check your connection."
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "plusOne": {
+    "message": "+1"
+  },
+  "plusOneTitle": {
+    "message": "Add one episode or chapter"
+  },
+  "behind": {
+    "message": "$N$ behind",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "nextEpisode": {
+    "message": "Ep. $EP$ · $WHEN$",
+    "placeholders": {
+      "ep": {
+        "content": "$1"
+      },
+      "when": {
+        "content": "$2"
+      }
+    }
+  },
+  "completed": {
+    "message": "Finished! What's your score?"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "skip": {
+    "message": "Not now"
+  },
+  "onThisPage": {
+    "message": "On this page"
+  },
+  "inYourList": {
+    "message": "In your list: $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "addPlanning": {
+    "message": "Plan to watch"
+  },
+  "addWatching": {
+    "message": "Start"
+  },
+  "notInKw": {
+    "message": "This work isn't on KanpaiWiki yet."
+  },
+  "desktopAlerts": {
+    "message": "Desktop alerts"
+  },
+  "openKw": {
+    "message": "Open KanpaiWiki"
+  },
+  "searchMenu": {
+    "message": "Search “%s” on KanpaiWiki"
+  },
+  "omniboxDefault": {
+    "message": "Search KanpaiWiki: %s"
+  },
+  "status_WATCHING": {
+    "message": "Watching"
+  },
+  "status_COMPLETED": {
+    "message": "Completed"
+  },
+  "status_PLANNING": {
+    "message": "Planning"
+  },
+  "status_DROPPED": {
+    "message": "Dropped"
+  },
+  "status_PAUSED": {
+    "message": "Paused"
+  },
+  "status_REPEATING": {
+    "message": "Rewatching"
+  },
+  "inTime": {
+    "message": "in $T$",
+    "placeholders": {
+      "t": {
+        "content": "$1"
+      }
+    }
+  },
+  "ago": {
+    "message": "$T$ ago",
+    "placeholders": {
+      "t": {
+        "content": "$1"
+      }
+    }
+  },
+  "aired": {
+    "message": "aired"
+  },
+  "searchPlaceholder": {
+    "message": "Search KanpaiWiki"
+  }
+}
