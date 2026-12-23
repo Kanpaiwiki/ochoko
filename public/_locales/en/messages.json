@@ -190,6 +190,28 @@
       }
     }
   },
+  "n_recommendation_liked": {
+    "message": "$ACTOR$ liked your recommendation «$TITLE$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "n_recommendation_disliked": {
+    "message": "$ACTOR$ disliked your recommendation «$TITLE$».",
+    "placeholders": {
+      "actor": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
   "n_activity_liked": {
     "message": "$ACTOR$ liked your activity.",
     "placeholders": {

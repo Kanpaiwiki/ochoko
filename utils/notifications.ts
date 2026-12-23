@@ -51,6 +51,10 @@ export function notificationText(n: KwNotification): string {
       return say(n.kind);
     case 'review_voted':
       return say(d.vote === 'dislike' ? 'review_disliked' : 'review_liked');
+    case 'recommendation_voted':
+      return d.title
+        ? say(d.vote === 'dislike' ? 'recommendation_disliked' : 'recommendation_liked', d.title)
+        : n.message;
     case 'forum_comment_replied':
     case 'forum_thread_commented':
       return say(n.kind, d.thread_title ?? '');
