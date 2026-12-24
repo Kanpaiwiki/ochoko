@@ -58,7 +58,7 @@ async function add(status: ListStatus) {
 
 <style scoped>
 .page { border-bottom: 1px solid var(--line); background: var(--bg-2); padding-top: 8px; }
-.label { padding: 0 12px; text-transform: uppercase; letter-spacing: 0.04em; font-size: 10px; }
-.pad { padding: 4px 12px 10px; }
+.label { padding: 0 14px; text-transform: uppercase; letter-spacing: 0.04em; font-size: var(--fs-xs); }
+.pad { padding: 4px 14px 10px; }
 .page .btn.ghost { background: var(--bg); }
 </style>

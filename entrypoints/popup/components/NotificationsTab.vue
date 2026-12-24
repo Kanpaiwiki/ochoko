@@ -61,9 +61,9 @@ onMounted(load);
 </script>
 
 <style scoped>
-.all { display: flex; justify-content: flex-end; padding: 6px 12px 0; }
+.all { display: flex; justify-content: flex-end; padding: 6px 14px 0; }
 .item { width: 100%; text-align: left; align-items: flex-start; }
 .item:hover { background: var(--bg-2); }
 .item.unread { box-shadow: inset 3px 0 var(--sakura); }
-.pic { width: 32px; height: 32px; border-radius: 6px; object-fit: cover; flex: none; }
+.pic { width: 36px; height: 36px; border-radius: 6px; object-fit: cover; flex: none; }
 </style>
