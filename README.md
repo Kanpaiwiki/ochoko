@@ -1,85 +1,84 @@
-# Ochoko — extensión de navegador de KanpaiWiki
+<div align="center">
 
-Tu lista de KanpaiWiki en el navegador (Chrome y Firefox, Manifest V3). Hecha con
-[WXT](https://wxt.dev) + Vue y solo habla con la **API pública** (`/api/public/v1`) con
-OAuth2 + PKCE, como cualquier app de terceros.
+<img src=".github/assets/banner.png" alt="Ochoko, la extensión de navegador de KanpaiWiki" width="100%">
 
-## Qué hace
+<br><br>
 
-- **Viendo**: lo que estás viendo o repitiendo, con +1, «N por detrás» y cuenta atrás del
-  próximo episodio (`/me/schedule`). Al llegar al último episodio pide la nota.
-- **Avisos**: notificaciones con el número en el icono; las nuevas salen en el escritorio
-  y los episodios nuevos traen botón «+1» (en Chrome; Firefox no tiene botones).
-- **Búsqueda**: en la ventana, en la barra de direcciones (`kw frieren`) y con clic
-  derecho sobre un texto seleccionado.
-- **En esta página**: si la pestaña es una ficha de AniList o MyAnimeList, muestra la obra
-  en KanpaiWiki y deja añadirla (`/media/lookup`).
-- Atajo `Alt+K` para abrir la ventana.
+**Acabas un episodio, un clic y apuntado.**<br>
+Ochoko lleva tu lista de KanpaiWiki al navegador, estés en la web que estés.
 
-Sin scripts en ninguna web: `activeTab` solo deja ver la dirección de la pestaña al abrir
-la ventana.
+[![Instalar en Chrome](https://img.shields.io/badge/Instalar_en_Chrome-d75c77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/bgpiolccjjdeebbbfmnnbdpicpanplii)
+[![Visita KanpaiWiki](https://img.shields.io/badge/Visita_KanpaiWiki-5b7fa5?style=for-the-badge)](https://kanpaiwiki.com)
 
-## Desarrollo
+<sub>También habrá versión para Firefox.</sub>
 
-```bash
-cp .env.example .env   # rellenar WXT_KW_CLIENT_ID (y la clave, ver abajo)
-npm install
-npm run dev            # abre Chrome con la extensión y recarga al guardar
-npm run dev:firefox
-npm run check          # tipos
-```
+</div>
 
-`npm run build` y `zip` usan `.env.production` (producción); para compilar contra dev,
-`npm run build:dev`.
+<br>
 
-Para cargarla a mano: `npm run build:dev` y, en `chrome://extensions` (modo desarrollador),
-«Cargar descomprimida» → `.output/chrome-mv3-dev`. Firefox: `about:debugging` →
-«Cargar complemento temporal» → `.output/firefox-mv3-dev/manifest.json`
-(tras `npm run build:dev:firefox`).
+## 🌸 Tu lista, a un clic
 
-### App OAuth
+Todo lo que estás viendo, en una ventanita: por qué episodio vas, cuántos llevas de retraso y
+cuánto falta para el siguiente. ¿Has visto uno? Pulsa **+1**. Al llegar al último, te pide la
+nota.
 
-La extensión es una app **pública** (sin secreto) registrada en Ajustes → Apps. Su
-dirección de vuelta depende del id de la extensión:
+<div align="center">
+<img src="store/captura-1-viendo.png" alt="La ventana de Ochoko con la lista de lo que estás viendo y sus botones +1" width="720">
+</div>
 
-- Chrome: `https://<id>.chromiumapp.org/`. El id sale de `WXT_KW_MANIFEST_KEY` (clave
-  pública en base64); sin ella, Chrome lo calcula de la carpeta y cambia en cada equipo.
-- Firefox: `https://<sha1 de ochoko@kanpaiwiki.com>.extensions.allizom.org/`.
+<br>
 
-En dev la pantalla de inicio de sesión muestra la dirección exacta.
+## 🔔 Entérate de todo
 
-En producción la app es «Ochoko», de la cuenta `kanpaiwiki`. Tiene la dirección de
-Firefox; la de Chrome se añade tras la primera subida a la Chrome Web Store, que es quien
-fija el id (su clave pública, en «Paquete», sirve para tener el mismo id en local).
+Los episodios nuevos, los comentarios y el resto de tus notificaciones de KanpaiWiki, con el
+número en el icono y avisos en el escritorio. En Chrome puedes sumar el episodio desde el
+propio aviso.
 
-## Iconos
+<div align="center">
+<img src="store/captura-2-avisos.png" alt="La pestaña de avisos de Ochoko, con episodios nuevos y comentarios" width="720">
+</div>
 
-`npm run icons` (Python + Pillow) dibuja `public/icon/*.png`: la ochoko blanca con sake
-rosa sobre fondo sakura.
+<br>
 
-## Publicar
+## 🔍 Busca sin salir de donde estás
 
-```bash
-npm run zip            # .output/ochoko-<versión>-chrome.zip
-npm run zip:firefox    # incluye el zip de fuentes que pide AMO
-```
+Desde la ventana, escribiendo `kw frieren` en la barra de direcciones o con clic derecho sobre
+un texto seleccionado.
 
-Sin `.env`, el código ya usa los valores de producción (API, web y `client_id` de la app
-pública, que no es secreto). Ambas tiendas piden una política de privacidad
-(`https://kanpaiwiki.com/legal/privacy`). Las imágenes de las tiendas están en `store/`.
+<div align="center">
+<img src="store/captura-3-busqueda.png" alt="Resultados al buscar «frieren» en Ochoko" width="720">
+</div>
 
-### Firefox (AMO): compilar desde el código fuente
+<br>
 
-Node 22 y npm 10, sin `.env`:
+## 🍶 Y además
 
-```bash
-npm ci
-npm run zip:firefox    # .output/firefox-mv3 = el contenido de ochoko-<versión>-firefox.zip
-```
+- **Reconoce lo que estás mirando.** Si abres Ochoko en una ficha de AniList o MyAnimeList, te
+  enseña esa obra en KanpaiWiki para añadirla a tu lista.
+- **Se abre con el teclado:** `Alt+K`.
 
-El aviso `UNSAFE_VAR_ASSIGNMENT` (innerHTML) de `web-ext lint` sale del motor de Vue, no
-de este código, que no usa `v-html`.
+## 🔒 Solo mira cuando tú la abres
 
-## Licencia
+- No se mete en las páginas que visitas. Solo ve la dirección de la pestaña en la que estás, y
+  solo cuando abres su ventana.
+- Entras con tu cuenta en la propia web de KanpaiWiki: Ochoko nunca ve tu contraseña.
+- Más detalles, en la [política de privacidad](https://kanpaiwiki.com/legal/privacy).
 
-[MIT](LICENSE). Los nombres y el logo de KanpaiWiki y Ochoko no entran en la licencia.
+## 💬 ¿Algo no funciona?
+
+[Cuéntanoslo aquí](https://github.com/Kanpaiwiki/ochoko/issues) o pásate por el
+[Discord de KanpaiWiki](https://discord.com/invite/9WjnB3fWXu). Las ideas también valen.
+
+<br>
+
+<div align="center">
+
+---
+
+**¿Por qué «Ochoko»?** Un *ochoko* (お猪口) es el vasito en el que se bebe el sake.<br>
+Pequeño y siempre a mano. Se lo llena [Tokkuri](https://github.com/Kanpaiwiki/tokkuri), nuestro bot de Discord. *Kanpai!* 🍶
+
+<sub>¿Vienes a ver el código o a compilarla? Empieza por la <a href="docs/desarrollo.md">guía de desarrollo</a>.<br>
+Licencia <a href="LICENSE">MIT</a>. Los nombres y el logo de KanpaiWiki y Ochoko no entran en la licencia.</sub>
+
+</div>
