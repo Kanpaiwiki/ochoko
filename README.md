@@ -9,7 +9,7 @@ Ochoko lleva tu lista de KanpaiWiki al navegador, estés en la web que estés.
 
 [![Instalar en Chrome](https://img.shields.io/badge/Instalar_en_Chrome-d75c77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/bgpiolccjjdeebbbfmnnbdpicpanplii)
 [![Instalar en Firefox](https://img.shields.io/badge/Instalar_en_Firefox-d75c77?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/ochoko-kanpaiwiki/)
-[![Visita KanpaiWiki](https://img.shields.io/badge/Visita_KanpaiWiki-5b7fa5?style=for-the-badge)](https://kanpaiwiki.com)
+[![Ver en KanpaiWiki](https://img.shields.io/badge/Ver_en_KanpaiWiki-5b7fa5?style=for-the-badge)](https://kanpaiwiki.com/apps#ochoko)
 
 </div>
 
@@ -75,7 +75,7 @@ un texto seleccionado.
 ---
 
 **¿Por qué «Ochoko»?** Un *ochoko* (お猪口) es el vasito en el que se bebe el sake.<br>
-Pequeño y siempre a mano. Se lo llena [Tokkuri](https://github.com/Kanpaiwiki/tokkuri), nuestro bot de Discord. *Kanpai!* 🍶
+Pequeño y siempre a mano. Se lo llena [Tokkuri](https://kanpaiwiki.com/apps#tokkuri), nuestro bot de Discord. *Kanpai!* 🍶
 
 <sub>¿Vienes a ver el código o a compilarla? Empieza por la <a href="docs/desarrollo.md">guía de desarrollo</a>.<br>
 Licencia <a href="LICENSE">MIT</a>. Los nombres y el logo de KanpaiWiki y Ochoko no entran en la licencia.</sub>
