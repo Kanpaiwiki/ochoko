@@ -8,9 +8,8 @@
 Ochoko lleva tu lista de KanpaiWiki al navegador, estés en la web que estés.
 
 [![Instalar en Chrome](https://img.shields.io/badge/Instalar_en_Chrome-d75c77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/bgpiolccjjdeebbbfmnnbdpicpanplii)
+[![Instalar en Firefox](https://img.shields.io/badge/Instalar_en_Firefox-d75c77?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/ochoko-kanpaiwiki/)
 [![Visita KanpaiWiki](https://img.shields.io/badge/Visita_KanpaiWiki-5b7fa5?style=for-the-badge)](https://kanpaiwiki.com)
-
-<sub>También habrá versión para Firefox.</sub>
 
 </div>
 
